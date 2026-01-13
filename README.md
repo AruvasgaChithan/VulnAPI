@@ -65,7 +65,7 @@ Prerequisites
 
 **Clone the Repository**
 ```bash
-git clone https://github.com/<your-username>/VulnAPI.git
+git clone https://github.com/AruvasgaChithan/VulnAPI.git
 ```
 **Navigate into the Project**
 ```bash
@@ -119,8 +119,9 @@ For educational and ethical testing only
 Cybersecurity • API Security • Bug Bounty • CTFs
 
 ## 🔗 Connect with Me
-<p align="left"> <a href="https://www.linkedin.com/in/<your-linkedin-username>/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-View_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="https://medium.com/@<your-medium-username>" target="_blank"> <img src="https://img.shields.io/badge/Medium-Read_Articles-000000?style=for-the-badge&logo=medium&logoColor=white" /> </a> </p>
+<p align="left"> <a href="https://www.linkedin.com/in/aruvasaga-chithan/" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-View_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="https://medium.com/@aruvasagachithan" target="_blank"> <img src="https://img.shields.io/badge/Medium-Read_Articles-000000?style=for-the-badge&logo=medium&logoColor=white" /> </a> </p>
 
 ⭐ If you enjoy realistic security labs — give it a star.
 Think like an attacker. Hack ethically.
+
 
