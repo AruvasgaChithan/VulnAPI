@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+{% set solved_count = solved|length %}
+{% set total_count = challenges|length %}
+{% set progress_percent = (solved_count * 100) / total_count %}
+
+<h2 class="page-title">Challenges</h2>
+
+{# =====================
+   VICTORY BANNER
+===================== #}
+{% if solved_count == total_count %}
+<div class="victory-banner">
+  🎉 All OWASP API Top 10 Challenges Solved!
+</div>
+{% endif %}
+
+{# =====================
+   PROGRESS BAR
+===================== #}
+<div class="progress-wrapper">
+  <div class="progress-label">
+    Progress: {{ solved_count }}/{{ total_count }}
+  </div>
+
+  <div class="progress-bar">
+    <div
+      class="progress-fill"
+      style="width: {{ progress_percent }}%;">
+    </div>
+  </div>
+</div>
+
+{# =====================
+   CHALLENGE GRID
+===================== #}
+<div class="challenge-grid">
+
+  {% for c in challenges %}
+  {% set is_solved = c.id in solved %}
+
+  <div class="challenge-card{% if is_solved %} solved{% endif %}">
+
+    <div class="card-header">
+      <span class="api-tag">{{ c.id }}</span>
+
+      {% if is_solved %}
+      <span class="solved-badge">✔ Solved</span>
+      {% endif %}
+    </div>
+
+    <h3 class="card-title">{{ c.name }}</h3>
+
+    <p class="card-status">
+      Status:
+      {% if is_solved %}
+        <span class="status-solved">Solved</span>
+      {% else %}
+        <span class="status-unsolved">Not Solved</span>
+      {% endif %}
+    </p>
+
+    {% if not is_solved %}
+    <form method="POST" action="/submit-flag" class="flag-form">
+      <input type="hidden" name="challenge_id" value="{{ c.id }}">
+
+      <input
+        type="text"
+        name="flag"
+        placeholder="VULNAPI{...}"
+        autocomplete="off"
+        required
+      />
+
+      <button type="submit">Submit Flag</button>
+    </form>
+    {% endif %}
+
+  </div>
+  {% endfor %}
+
+</div>
+
+{% endblock %}

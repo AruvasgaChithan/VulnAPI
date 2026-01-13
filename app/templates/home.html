@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero-section">
+    <center><h1 class="page-title">VulnAPI</h1></center>
+    <p class="hero-subtitle">
+        A deliberately vulnerable <b>OWASP API Top 10</b> lab designed for security researchers 
+        to practice real-world exploitation techniques.
+    </p>
+</section>
+
+<div class="features-grid">
+    <div class="feature-card">
+        <div class="icon">🔍</div>
+        <h3>Endpoint Discovery</h3>
+        <p>Master the art of manual API endpoint discovery without automated tools.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="icon">🧠</div>
+        <h3>Logic & Auth</h3>
+        <p>Exploit complex logic flaws and broken authorization mechanisms.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="icon">🌐</div>
+        <h3>SSRF & Consumption</h3>
+        <p>Practice Server-Side Request Forgery and unsafe consumption patterns.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="icon">📦</div>
+        <h3>Inventory Issues</h3>
+        <p>Identify misconfigurations and improper asset management.</p>
+    </div>
+</div>
+
+<div class="mission-statement">
+    <p>
+        This lab simulates real-world bug bounty targets — 
+        <strong>no hand-holding, no auto-discovery</strong>.
+    </p>
+</div>
+
+{% endblock %}
